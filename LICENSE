@@ -1,0 +1,64 @@
+QIMR Noncommercial Academic Research License
+Version 1.0
+
+1. Scope
+
+This license covers the original QIMR source code, experiment and plotting
+scripts, documentation, and simulation data included in this release, to
+the extent that the respective rights holders control those rights. These
+items are the "Materials". Third-party components and dependencies retain
+their own terms. The accompanying manuscript is outside this license.
+
+This license applies to the release with which it is supplied. The rights
+holders may offer separate permissions or release other versions under
+different terms. A later change of license does not by itself change the
+permissions already granted for this release.
+
+2. Permitted use
+
+The rights holders grant you a worldwide, royalty-free, nonexclusive
+license, for the duration of the applicable rights and subject to the
+conditions below, to download, copy, run, analyze, and modify the Materials
+solely for noncommercial academic research, scholarly peer review, and
+the reproduction, verification, or comparison of research results.
+
+You may share copies and modifications privately with collaborators and
+reviewers for those purposes. Include this license, retain any existing
+attribution and copyright notices, and identify your modifications. Each
+recipient receives the same permissions directly from the rights holders.
+
+3. Scholarly publication and credit
+
+You may publish your research findings, comparisons, aggregate results,
+and figures generated in the course of a permitted use, including in
+journals and conference proceedings distributed by commercial publishers.
+Publication through such a venue alone does not make the research
+commercial. In resulting publications, credit the QIMR contributors and
+cite the release used. See CITATION.cff for authors and version details.
+
+4. Uses requiring separate permission
+
+Commercial use requires prior written permission from the relevant rights
+holders. Examples include incorporating the Materials into a commercial
+product or service, using them for commercial product development or
+testing, or using them to perform paid consulting work.
+
+Except as allowed above or under section 5, public redistribution of the
+Materials or modified copies, sublicensing, and uses outside the permitted
+purposes also require prior written permission. To share the release,
+please link to its official repository or archive. For permission requests,
+contact the corresponding authors of the accompanying manuscript.
+
+5. Other rights
+
+This license does not limit rights granted by applicable law, including
+exceptions and limitations to copyright, or permissions independently
+granted under the terms of a hosting platform. It does not claim exclusive
+rights in scientific facts, mathematical ideas, or independently written
+implementations. No patent or trademark license is granted here.
+
+6. Disclaimer
+
+The Materials are provided "as is", without warranties of any kind. To
+the extent permitted by applicable law, the rights holders and contributors
+are not liable for damages arising from use of the Materials.

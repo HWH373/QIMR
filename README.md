@@ -6,6 +6,20 @@ Recursions and Multi-Reference Search*. QIMR uses prefix-chain
 recursions for the energy and gradient, then searches over a population of spin
 vectors with multiple local quantum annealing (LQA) trajectories per generation.
 
+## License and citation
+
+The [QIMR Noncommercial Academic Research License](LICENSE) covers the
+original code, documentation, and simulation data in this release.
+You may run and modify them for noncommercial academic research, peer
+review, and reproducibility studies. You may publish your findings and
+generated figures with credit to the contributors and a citation to the
+release. See [CITATION.cff](CITATION.cff) for the citation details.
+
+Commercial use and public redistribution of the materials or modified
+copies require separate written permission, subject to the exceptions in
+the license. For permission requests, contact the corresponding authors
+of the accompanying manuscript.
+
 ## Setup
 
 Use Python 3.12 and an NVIDIA GPU with a working CUDA runtime for detection.

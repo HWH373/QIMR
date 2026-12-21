@@ -3,6 +3,8 @@ message: "If you use this code or the accompanying simulation data, please cite 
 title: "QIMR: Code and Simulation Data for Quantum-Inspired MIMO Detection via Prefix-Chain Recursions and Multi-Reference Search"
 type: software
 version: "1.0.0"
+repository-code: "https://github.com/HWH373/QIMR"
+license-url: "https://github.com/HWH373/QIMR/blob/v1.0.0/LICENSE"
 authors:
   - family-names: "He"
     given-names: "Xiaofan"
