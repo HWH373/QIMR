@@ -1,0 +1,28 @@
+cff-version: "1.2.0"
+message: "If you use this code or the accompanying simulation data, please cite this release."
+title: "QIMR: Code and Simulation Data for Quantum-Inspired MIMO Detection via Prefix-Chain Recursions and Multi-Reference Search"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "He"
+    given-names: "Xiaofan"
+    affiliation: "Beijing Institute of Technology"
+  - family-names: "Chen"
+    given-names: "Tian"
+    affiliation: "Beijing Institute of Technology"
+  - family-names: "Zhang"
+    given-names: "Xiangdong"
+    affiliation: "Beijing Institute of Technology"
+abstract: >-
+  This release provides a Python/CuPy implementation of the quantum-inspired
+  multi-reference (QIMR) detector for MIMO systems with square Gray-QAM.
+  It includes benchmark scripts, 15 CSV files with aggregate simulation results,
+  and a plotting script for Figures 3–8 of the accompanying manuscript.
+  The channel generation scripts are included. Raw channel banks and pilot
+  hyperparameter search runs are excluded.
+keywords:
+  - MIMO detection
+  - quantum-inspired optimization
+  - Gray-QAM
+  - local quantum annealing
+  - bit error rate

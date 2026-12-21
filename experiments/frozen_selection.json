@@ -1,0 +1,42 @@
+{
+  "baseline": {
+    "topology": {
+      "population_size": 300,
+      "generations": 500,
+      "n_iter": 160,
+      "n_references": 5,
+      "n_reproduction_parents": 4
+    },
+    "params": {
+      "gamma": 4.0,
+      "lr": 0.34,
+      "reference_strength": 1.0,
+      "mutation_bits": [
+        8,
+        4,
+        2
+      ],
+      "stage_ratio": "C"
+    }
+  },
+  "selected_cdl_d": {
+    "topology": {
+      "population_size": 300,
+      "generations": 100,
+      "n_iter": 800,
+      "n_references": 5,
+      "n_reproduction_parents": 4
+    },
+    "params": {
+      "gamma": 4.0,
+      "lr": 0.08,
+      "reference_strength": 1.0,
+      "mutation_bits": [
+        8,
+        4,
+        2
+      ],
+      "stage_ratio": "C"
+    }
+  }
+}
